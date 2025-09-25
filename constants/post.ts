@@ -1,0 +1,1 @@
+export const MAX_COMPACT_REPLIES = 3;
